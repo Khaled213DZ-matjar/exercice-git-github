@@ -1,0 +1,1 @@
+git log pour verifier les sauvegardes, git log --oneline est une version plus courte
