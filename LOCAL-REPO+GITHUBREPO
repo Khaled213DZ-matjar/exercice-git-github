@@ -1,0 +1,8 @@
+git init premiere fois pour cree un fichier
+mise a jour git add . \ git commit -m "ameliore"
+passage github git remote add origin https://github.com/Khaled213DZ-matjar/exercice-git-github.git
+git branch -M main
+git push -u origin main
+pour envoyé de local repo vers github utilise la commande git push 
+utilise la fonction fork pour utilise un travail en equipe 
+pour un retour au local repo utilise la commande git pull
